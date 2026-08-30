@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" width="100%" height="100%">
+  <defs>
+    <filter id="shadow3" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000" flood-opacity="0.1" />
+    </filter>
+  </defs>
+  <rect x="20" y="20" width="360" height="520" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2" filter="url(#shadow3)"/>
+  
+  <text x="200" y="70" font-family="'Space Grotesk', monospace, sans-serif" font-size="18" font-weight="bold" fill="#7C2D12" text-anchor="middle">URBAN BOOKS &amp; STATIONERY</text>
+  <text x="200" y="92" font-family="monospace" font-size="11" fill="#64748B" text-anchor="middle">Arts &amp; Literature • Main Boulevard</text>
+  
+  <line x1="40" y1="125" x2="360" y2="125" stroke="#E2E8F0" stroke-dasharray="4,4" stroke-width="2"/>
+  
+  <text x="40" y="150" font-family="monospace" font-size="12" fill="#475569">DATE: 2026-08-27</text>
+  <text x="360" y="150" font-family="monospace" font-size="12" fill="#475569" text-anchor="end">TXN: #UB-8819</text>
+  
+  <line x1="40" y1="188" x2="360" y2="188" stroke="#0F172A" stroke-width="1.5"/>
+  
+  <text x="40" y="225" font-family="monospace" font-size="13" font-weight="bold" fill="#1E293B">Design Systems Hardcover</text>
+  <text x="360" y="225" font-family="monospace" font-size="13" font-weight="bold" fill="#1E293B" text-anchor="end">$32.00</text>
+  
+  <text x="40" y="265" font-family="monospace" font-size="13" font-weight="bold" fill="#1E293B">Fountain Pen Ink (50ml)</text>
+  <text x="360" y="265" font-family="monospace" font-size="13" font-weight="bold" fill="#1E293B" text-anchor="end">$13.00</text>
+  
+  <line x1="40" y1="345" x2="360" y2="345" stroke="#CBD5E1" stroke-dasharray="4,4" stroke-width="1.5"/>
+  
+  <rect x="40" y="390" width="320" height="40" rx="4" fill="#FEF3C7"/>
+  <text x="55" y="416" font-family="'Space Grotesk', monospace" font-size="16" font-weight="bold" fill="#92400E">TOTAL</text>
+  <text x="345" y="416" font-family="'Space Grotesk', monospace" font-size="18" font-weight="bold" fill="#B45309" text-anchor="end">$45.00</text>
+  
+  <text x="200" y="485" font-family="monospace" font-size="11" fill="#64748B" text-anchor="middle">MEMBERSHIP CARD SCANNED</text>
+</svg>

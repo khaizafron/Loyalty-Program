@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" width="100%" height="100%">
+  <defs>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000" flood-opacity="0.1" />
+    </filter>
+  </defs>
+  <!-- Background Paper -->
+  <rect x="20" y="20" width="360" height="520" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2" filter="url(#shadow)"/>
+  
+  <!-- Jagged Receipt Edge Pattern -->
+  <path d="M 20 20 L 40 10 L 60 20 L 80 10 L 100 20 L 120 10 L 140 20 L 160 10 L 180 20 L 200 10 L 220 20 L 240 10 L 260 20 L 280 10 L 300 20 L 320 10 L 340 20 L 360 10 L 380 20" fill="none" stroke="#CBD5E1" stroke-width="2"/>
+  
+  <!-- Merchant Header -->
+  <text x="200" y="70" font-family="'Space Grotesk', monospace, sans-serif" font-size="20" font-weight="bold" fill="#0F172A" text-anchor="middle">METRO TECH SUPERSTORE</text>
+  <text x="200" y="92" font-family="monospace" font-size="11" fill="#64748B" text-anchor="middle">Store #402 • 742 Evergreen Terrace</text>
+  <text x="200" y="108" font-family="monospace" font-size="11" fill="#64748B" text-anchor="middle">Tel: (555) 019-8234 • Tax ID: 94-2819034</text>
+  
+  <!-- Divider -->
+  <line x1="40" y1="125" x2="360" y2="125" stroke="#E2E8F0" stroke-dasharray="4,4" stroke-width="2"/>
+  
+  <!-- Receipt Meta -->
+  <text x="40" y="150" font-family="monospace" font-size="12" fill="#475569">DATE: 2026-08-22</text>
+  <text x="360" y="150" font-family="monospace" font-size="12" fill="#475569" text-anchor="end">TIME: 14:32:10</text>
+  <text x="40" y="170" font-family="monospace" font-size="12" fill="#475569">RECEIPT #: REC-98214-X</text>
+  <text x="360" y="170" font-family="monospace" font-size="12" fill="#475569" text-anchor="end">CASHIER: ALICE</text>
+  
+  <!-- Divider -->
+  <line x1="40" y1="188" x2="360" y2="188" stroke="#0F172A" stroke-width="1.5"/>
+  
+  <!-- Line Items -->
+  <text x="40" y="215" font-family="monospace" font-size="13" font-weight="bold" fill="#1E293B">Mechanical Keyboard RGB</text>
+  <text x="360" y="215" font-family="monospace" font-size="13" font-weight="bold" fill="#1E293B" text-anchor="end">$89.90</text>
+  <text x="40" y="235" font-family="monospace" font-size="11" fill="#64748B">  1 x $89.90 (SKU #88210)</text>
+  
+  <text x="40" y="265" font-family="monospace" font-size="13" font-weight="bold" fill="#1E293B">Ergonomic Mouse Pro</text>
+  <text x="360" y="265" font-family="monospace" font-size="13" font-weight="bold" fill="#1E293B" text-anchor="end">$45.00</text>
+  <text x="40" y="285" font-family="monospace" font-size="11" fill="#64748B">  1 x $45.00 (SKU #44192)</text>
+  
+  <text x="40" y="315" font-family="monospace" font-size="13" font-weight="bold" fill="#1E293B">USB-C Braided Cable 2M</text>
+  <text x="360" y="315" font-family="monospace" font-size="13" font-weight="bold" fill="#1E293B" text-anchor="end">$14.60</text>
+  <text x="40" y="335" font-family="monospace" font-size="11" fill="#64748B">  1 x $14.60 (SKU #12093)</text>
+  
+  <!-- Divider -->
+  <line x1="40" y1="355" x2="360" y2="355" stroke="#CBD5E1" stroke-dasharray="4,4" stroke-width="1.5"/>
+  
+  <!-- Subtotal & Taxes -->
+  <text x="40" y="380" font-family="monospace" font-size="12" fill="#64748B">SUBTOTAL</text>
+  <text x="360" y="380" font-family="monospace" font-size="12" fill="#64748B" text-anchor="end">$149.50</text>
+  
+  <text x="40" y="400" font-family="monospace" font-size="12" fill="#64748B">TAX (0.00% PROMO)</text>
+  <text x="360" y="400" font-family="monospace" font-size="12" fill="#64748B" text-anchor="end">$0.00</text>
+  
+  <!-- Grand Total Highlight -->
+  <rect x="40" y="415" width="320" height="40" rx="4" fill="#F1F5F9"/>
+  <text x="55" y="441" font-family="'Space Grotesk', monospace" font-size="16" font-weight="bold" fill="#0F172A">TOTAL AMOUNT</text>
+  <text x="345" y="441" font-family="'Space Grotesk', monospace" font-size="18" font-weight="bold" fill="#2563EB" text-anchor="end">$149.50</text>
+  
+  <!-- Barcode -->
+  <rect x="70" y="475" width="260" height="30" fill="#0F172A" rx="2"/>
+  <line x1="85" y1="475" x2="85" y2="505" stroke="#FFF" stroke-width="3"/>
+  <line x1="95" y1="475" x2="95" y2="505" stroke="#FFF" stroke-width="1.5"/>
+  <line x1="110" y1="475" x2="110" y2="505" stroke="#FFF" stroke-width="4"/>
+  <line x1="125" y1="475" x2="125" y2="505" stroke="#FFF" stroke-width="2"/>
+  <line x1="140" y1="475" x2="140" y2="505" stroke="#FFF" stroke-width="5"/>
+  <line x1="155" y1="475" x2="155" y2="505" stroke="#FFF" stroke-width="2"/>
+  <line x1="170" y1="475" x2="170" y2="505" stroke="#FFF" stroke-width="3"/>
+  <line x1="190" y1="475" x2="190" y2="505" stroke="#FFF" stroke-width="4"/>
+  <line x1="210" y1="475" x2="210" y2="505" stroke="#FFF" stroke-width="2"/>
+  <line x1="230" y1="475" x2="230" y2="505" stroke="#FFF" stroke-width="5"/>
+  <line x1="250" y1="475" x2="250" y2="505" stroke="#FFF" stroke-width="3"/>
+  <line x1="270" y1="475" x2="270" y2="505" stroke="#FFF" stroke-width="2"/>
+  <line x1="290" y1="475" x2="290" y2="505" stroke="#FFF" stroke-width="4"/>
+  <line x1="310" y1="475" x2="310" y2="505" stroke="#FFF" stroke-width="2"/>
+
+  <text x="200" y="522" font-family="monospace" font-size="10" fill="#94A3B8" text-anchor="middle">* THANK YOU FOR SHOPPING WITH US *</text>
+</svg>

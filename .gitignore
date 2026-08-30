@@ -1,0 +1,204 @@
+# ============================================
+# DEPENDENCIES
+# ============================================
+node_modules/
+jspm_packages/
+bower_components/
+
+# ============================================
+# BUILD OUTPUT
+# ============================================
+dist/
+build/
+out/
+*.tsbuildinfo
+*.tsbuildinfo.*
+
+# ============================================
+# ENVIRONMENT VARIABLES (CRITICAL - NEVER COMMIT)
+# ============================================
+.env
+.env.local
+.env.development
+.env.development.local
+.env.test
+.env.test.local
+.env.production
+.env.production.local
+.env.*.local
+
+# ============================================
+# DATABASE & DATA FILES (CRITICAL - NEVER COMMIT)
+# ============================================
+# PostgreSQL data directories
+pgdata/
+pgdata_live/
+pgdata_live_backup_config/
+.data/
+*.dump
+*.sql.gz
+*.backup
+
+# Database backups
+old_data_backup.dump
+*.bak
+
+# SQLite (if used)
+*.sqlite
+*.sqlite3
+*.db
+
+# ============================================
+# LOGS (NEVER COMMIT)
+# ============================================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+bun-debug.log*
+lerna-debug.log*
+pg_live.log
+pg_old.log
+test-output.txt
+
+# ============================================
+# TEST COVERAGE & REPORTS
+# ============================================
+coverage/
+.nyc_output/
+*.lcov
+.junit/
+test-results/
+playwright-report/
+cypress/videos/
+cypress/screenshots/
+
+# ============================================
+# CACHES
+# ============================================
+.cache/
+.eslintcache
+.stylelintcache
+.vite/
+.parcel-cache/
+.turbo/
+.next/
+.nuxt/
+
+# ============================================
+# TEMPORARY & OS FILES
+# ============================================
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.#*
+#*#
+
+# ============================================
+# EDITOR / IDE
+# ============================================
+# Visual Studio Code
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/*.code-snippets
+.history/
+
+# JetBrains IDEs (IntelliJ, WebStorm, etc.)
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.suo
+*.swp
+*.swn
+*.swm
+.netrwhist
+
+# ============================================
+# AI TOOLING & LOCAL HISTORY
+# ============================================
+.agents/
+.claude/
+.cursor/
+.aider*
+codeium/
+.codegpt/
+.tabnine/
+
+# ============================================
+# PACKAGE MANAGERS
+# ============================================
+# Yarn
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+.pnp.*
+
+# pnpm
+.pnpm-debug.log*
+
+# Bun (not used in this project)
+bun.lockb
+
+# ============================================
+# MISCELLANEOUS
+# ============================================
+# Metadata files
+metadata.json
+
+# Secrets & credentials
+*.pem
+*.key
+*.cert
+*.crt
+*.p12
+*.pfx
+secrets/
+.secrets/
+
+# Local development files
+local/
+.local/
+dev-local/
+
+# Documentation builds
+docs/_build/
+docs/.vitepress/dist/
+docs/.vitepress/cache/
+
+
+# PROJECT-SPECIFIC EXCLUSIONS
+# ============================================
+# Assessment PDF (keep .md version only)
+Developer_Loyalty_Program_Assessment.pdf
+
+# Superpowers plans (AI tooling artifact)
+docs/superpowers/
+REPORTS
+.history
